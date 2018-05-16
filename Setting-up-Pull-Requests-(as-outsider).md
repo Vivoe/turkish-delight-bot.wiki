@@ -16,6 +16,12 @@ git config --global user.name "your username"
 - Change directory to a folder or place where you want to store all your GitHub repositories eg. `\~\Desktop\GitHub`. You can do so by the following commands: `cd Desktop\GitHub`
 
 - Clone this repository by clicking on the Git Clone/Download button to get the HTTPS link and copy it. Run this command `git clone <HTTPS link>"` and cd to the newly created folder (`cd turkish-delight-not`)
+- You will probably be prompted to run these commands again:
+```
+git config --global user.email "youemail@email.com"
+git config --global user.name "your username"
+```
+and login to GitHub
 
 ### Create a branch
 - Run this command `git checkout -b "insert_name"`
