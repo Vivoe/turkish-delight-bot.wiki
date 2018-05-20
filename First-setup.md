@@ -26,6 +26,11 @@ It's probably recommended for you to use either Anaconda or virtualenv.
     "admin_channels":["Channel ID"]
 }
 ```
+To get the server ID, go on Discord -> Server settings -> Widget -> Server ID.
+To get channel IDs, run:
+```
+python3 bin/get_server_channels.py ServerID
+```
 
 5) Run the server:
 ```
